@@ -3,7 +3,7 @@
 namespace A3020\Shortcodes\Event;
 
 use A3020\Shortcodes\Entity\Shortcode;
-use Symfony\Component\EventDispatcher\Event;
+use Symfony\Contracts\EventDispatcher\Event;
 
 class Resolve extends Event
 {
